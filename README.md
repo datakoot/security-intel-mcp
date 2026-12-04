@@ -1,5 +1,7 @@
 # Security Intel MCP — by Datakoot
 
+[![datakoot/security-intel-mcp MCP server](https://glama.ai/mcp/servers/datakoot/security-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/datakoot/security-intel-mcp)
+
 Vulnerability intelligence for AI agents — as MCP tools your agent can call mid-task. One keyless call fuses NVD, CISA KEV and FIRST EPSS. No API keys.
 
 ## Tools
